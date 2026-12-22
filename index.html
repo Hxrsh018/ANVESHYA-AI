@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="ANVESHYA AI - Your Personal Learning Universe">
+  <title>ANVESHYA AI | Learn Smarter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">A</div>
+        <div>
+          <h2>ANVESHYA</h2>
+          <span>AI LEARNING UNIVERSE</span>
+        </div>
+      </div>
+
+      <p class="menu-label">WORKSPACE</p>
+
+      <nav>
+        <a href="#dashboard" class="nav-link active">⌂ Dashboard</a>
+        <a href="#learn" class="nav-link">✦ AI Learning</a>
+        <a href="#notes" class="nav-link">▤ Smart Notes</a>
+        <a href="#quiz" class="nav-link">◈ Quiz Arena</a>
+        <a href="#planner" class="nav-link">◷ Study Planner</a>
+        <a href="#progress" class="nav-link">↗ My Progress</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="upgrade-card">
+          <span>✧ YOUR POTENTIAL IS LIMITLESS</span>
+          <p>Keep learning. Keep growing.</p>
+        </div>
+        <p>ANVESHYA AI v1.0</p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+
+      <header class="topbar">
+        <div>
+          <span class="eyebrow">YOUR PERSONAL LEARNING UNIVERSE</span>
+          <h1>Welcome back, Explorer! 👋</h1>
+          <p>Discover something extraordinary today.</p>
+        </div>
+        <div class="profile">H</div>
+      </header>
+
+      <section id="dashboard" class="hero">
+        <div>
+          <span class="hero-tag">✦ LEARN SMARTER. GROW FASTER.</span>
+          <h2>Your journey to<br><span>limitless knowledge.</span></h2>
+          <p>One universe. Infinite possibilities. Start exploring, learning and creating.</p>
+          <a href="#learn" class="primary-btn">Start Exploring →</a>
+        </div>
+        <div class="hero-art">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="glow">✦</div>
+        </div>
+      </section>
+
+      <section class="section-heading">
+        <div>
+          <h2>Your Learning Universe</h2>
+          <p>Everything you need, in one place.</p>
+        </div>
+      </section>
+
+      <section class="feature-grid">
+        <article id="learn" class="feature-card">
+          <div class="feature-icon">✧</div>
+          <h3>AI Learning</h3>
+          <p>Explore concepts and understand difficult topics.</p>
+          <a href="#ai-tool">Explore →</a>
+        </article>
+
+        <article id="notes" class="feature-card">
+          <div class="feature-icon">▤</div>
+          <h3>Smart Notes</h3>
+          <p>Organise your thoughts and learning notes.</p>
+          <a href="#notes-tool">Explore →</a>
+        </article>
+
+        <article id="quiz" class="feature-card">
+          <div class="feature-icon">◈</div>
+          <h3>Quiz Arena</h3>
+          <p>Test your knowledge with interactive quizzes.</p>
+          <a href="#quiz-tool">Explore →</a>
+        </article>
+
+        <article id="planner" class="feature-card">
+          <div class="feature-icon">◷</div>
+          <h3>Study Planner</h3>
+          <p>Plan your learning journey efficiently.</p>
+          <a href="#planner-tool">Explore →</a>
+        </article>
+      </section>
+
+      <section class="tool-section" id="ai-tool">
+        <h2>✦ AI Concept Explorer</h2>
+        <p>Enter any topic you want to understand.</p>
+        <div class="search-box">
+          <input id="topicInput" type="text" placeholder="e.g. Artificial Intelligence, Gravity...">
+          <button id="exploreBtn">Explore</button>
+        </div>
+        <div id="aiResult" class="result-box">
+          Your learning journey starts here.
+        </div>
+      </section>
+
+      <section class="tool-section" id="notes-tool">
+        <h2>▤ Smart Notes</h2>
+        <textarea id="notesInput" placeholder="Write your learning notes here..."></textarea>
+        <button id="saveNotes">Save Notes</button>
+        <p id="notesStatus"></p>
+      </section>
+
+      <section class="tool-section" id="quiz-tool">
+        <h2>◈ Quick Knowledge Check</h2>
+        <p>Which planet is known as the Red Planet?</p>
+        <div class="quiz-options">
+          <button class="quiz-option">Earth</button>
+          <button class="quiz-option">Mars</button>
+          <button class="quiz-option">Venus</button>
+          <button class="quiz-option">Jupiter</button>
+        </div>
+        <p id="quizResult"></p>
+      </section>
+
+      <section class="tool-section" id="planner-tool">
+        <h2>◷ Study Planner</h2>
+        <input id="taskInput" type="text" placeholder="Enter a study task...">
+        <button id="addTask">Add Task</button>
+        <ul id="taskList"></ul>
+      </section>
+
+      <footer>
+        <p>ANVESHYA AI © 2026 | Learn Smarter. Grow Faster.</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
